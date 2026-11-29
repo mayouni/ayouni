@@ -49,14 +49,14 @@
   },
   "aicha.en.jpg": {
     "source": "books/aicha-book/assets/cover/cover.png",
-    "sha256": "0d7e1700056d62bc19fdf684f710118570831faaa8e04e9aed8d548b6c6fa25e",
+    "sha256": "3b52b0186b6124dc340445bdc208757ac81c397eb57955dabb033656f8e42d08",
     "width": 880,
-    "height": 1320
+    "height": 1150
   },
   "aicha.en.back.jpg": {
     "source": "books/aicha-book/assets/cover/back.png",
-    "sha256": "0ca05b644cd56a6d669a8992a3875b90a83dbd50d3a50a110142cd99cf6b31f0",
+    "sha256": "c8911e1eeeb5ba43cfe0c3e0d7063fe0f7a9416600c05984d13f2e0de0f0b90f",
     "width": 880,
-    "height": 1320
+    "height": 1150
   }
 }
