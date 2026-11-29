@@ -94,6 +94,41 @@
       },
       "author": "Mansour Ayouni",
       "known_gaps": []
+    },
+    {
+      "slug": "aicha",
+      "folder": "books/aicha-book",
+      "publish": true,
+      "readers": {
+        "en": "en/index.html"
+      },
+      "covers": {
+        "en": "assets/cover/cover.png"
+      },
+      "backs": {
+        "en": "assets/cover/back.png"
+      },
+      "menus": "enforce",
+      "voice": "enforce",
+      "colophon": "enforce",
+      "title": {
+        "en": "Aicha",
+        "fr": "Aicha"
+      },
+      "subtitle": {
+        "en": "A programmable assistant made of text files, and the discipline that keeps her answers true",
+        "fr": null
+      },
+      "series": {
+        "en": "Fourth of the AYOUNI books",
+        "fr": "Quatrième des livres AYOUNI"
+      },
+      "state": {
+        "en": "The book as a web reader.",
+        "fr": "Le livre en lecteur web, en anglais."
+      },
+      "author": "Mansour Ayouni",
+      "known_gaps": []
     }
   ]
 }

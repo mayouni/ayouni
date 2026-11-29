@@ -10,3 +10,6 @@
 [submodule "books/zayn-book"]
 	path = books/zayn-book
 	url = https://github.com/mayouni/zayn-book.git
+[submodule "books/aicha-book"]
+	path = books/aicha-book
+	url = https://github.com/mayouni/aicha-book.git
