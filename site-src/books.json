@@ -108,6 +108,7 @@
       "backs": {
         "en": "assets/cover/back.png"
       },
+      "dirs": ["assets/fonts"],
       "menus": "enforce",
       "voice": "enforce",
       "colophon": "enforce",
@@ -116,7 +117,7 @@
         "fr": "Aicha"
       },
       "subtitle": {
-        "en": "A programmable assistant made of text files, and the discipline that keeps her answers true",
+        "en": "Programmatic Intelligence and Domain Language Models for governed, sovereign AI agents",
         "fr": null
       },
       "series": {
