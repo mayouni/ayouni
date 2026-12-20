@@ -58,5 +58,17 @@
     "sha256": "6e29ce8524df9bf985e92545a8bade7fbfa4150b984425c024d561c6a3d4af92",
     "width": 880,
     "height": 1150
+  },
+  "testoor.en.jpg": {
+    "source": "books/testoor-book/assets/cover/cover.png",
+    "sha256": "2ff64dc801cb8a03b676449d4c823477b36af2fc0468a08b3da3affd02c34194",
+    "width": 880,
+    "height": 1150
+  },
+  "testoor.en.back.jpg": {
+    "source": "books/testoor-book/assets/cover/back.png",
+    "sha256": "9f903ecc4fb2ddc58e5890db3000a86414458e40ad801520ac4a88694511d627",
+    "width": 880,
+    "height": 1150
   }
 }
