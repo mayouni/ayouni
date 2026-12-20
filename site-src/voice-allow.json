@@ -30,6 +30,11 @@
       "scope": "testoor",
       "match": "\\bis not tested\\b",
       "reason": "The question that a person who decides asks of a program (the book's chapter 52), and the book's statements of how a version or a language is not tested; the subject of a testing book."
+    },
+    {
+      "scope": "testoor",
+      "match": "one limit: accepted",
+      "reason": "A box of the diagram of the book's chapter 37 (Figure 37.1): a ledger of two accounts and one limit, accepted by its court. A count of the ledger's limits and its verdict, not a line about what the book lacks."
     }
   ]
 }
