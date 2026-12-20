@@ -144,6 +144,9 @@
       "backs": {
         "en": "assets/cover/back.png"
       },
+      "dirs": [
+        "assets/fonts"
+      ],
       "menus": "enforce",
       "voice": "enforce",
       "colophon": "enforce",
@@ -155,8 +158,8 @@
           "authority": "HOUSE-49",
           "local": "print/testoor-en.pdf",
           "url": "https://github.com/mayouni/testoor-book/releases/download/proof-copy-2026-12-20/testoor-en.pdf",
-          "sha256": "317a65a6498b740fa733c995e195f5d94ae8b42c9f17b151c67c26960701f009",
-          "bytes": 12595799
+          "sha256": "579d6532282ef3f2e369483c4978f5bfcbb2eabd6fa9dedbe0d77550844a798e",
+          "bytes": 12588639
         }
       ],
       "title": {
