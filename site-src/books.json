@@ -130,6 +130,53 @@
       },
       "author": "Mansour Ayouni",
       "known_gaps": []
+    },
+    {
+      "slug": "testoor",
+      "folder": "books/testoor-book",
+      "publish": true,
+      "readers": {
+        "en": "en/index.html"
+      },
+      "covers": {
+        "en": "assets/cover/cover.png"
+      },
+      "backs": {
+        "en": "assets/cover/back.png"
+      },
+      "menus": "enforce",
+      "voice": "enforce",
+      "colophon": "enforce",
+      "downloads": [
+        {
+          "kind": "pdf",
+          "lang": "en",
+          "to": "book.pdf",
+          "authority": "HOUSE-49",
+          "local": "print/testoor-en.pdf",
+          "url": "https://github.com/mayouni/testoor-book/releases/download/proof-copy-2026-12-20/testoor-en.pdf",
+          "sha256": "317a65a6498b740fa733c995e195f5d94ae8b42c9f17b151c67c26960701f009",
+          "bytes": 12595799
+        }
+      ],
+      "title": {
+        "en": "Testoor",
+        "fr": "Testoor"
+      },
+      "subtitle": {
+        "en": "Testing for Refinement-Oriented Programming, Softanza's paradigm for the agentic era: every program a graph, every test a tour",
+        "fr": null
+      },
+      "series": {
+        "en": "Fifth of the AYOUNI books",
+        "fr": "Cinquième des livres AYOUNI"
+      },
+      "state": {
+        "en": "The book as a web reader, and a PDF to print with its covers.",
+        "fr": "Le livre en lecteur web, en anglais, et un PDF à imprimer avec ses couvertures."
+      },
+      "author": "Mansour Ayouni",
+      "known_gaps": []
     }
   ]
 }

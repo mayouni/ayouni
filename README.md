@@ -11,6 +11,7 @@ AYOUNI is the house mark; AYOUNI Press is its books imprint. The site is built f
 | `books/refinement-book/` | *Refinement-Oriented Programming*, the second of the AYOUNI books (submodule: its own repository and history) |
 | `books/zayn-book/` | *Interfaces Under Law* (the Zayn book: UI governance for people and AI agents, using the Zayn language), the third of the AYOUNI books (submodule: its own repository and history) |
 | `books/aicha-book/` | *Aicha* (Programmatic Intelligence and Domain Language Models for governed, sovereign AI agents), the fourth of the AYOUNI books (submodule: its own repository and history) |
+| `books/testoor-book/` | *Testoor* (Testing for Refinement-Oriented Programming, Softanza's paradigm for the agentic era: every program a graph, every test a tour), the fifth of the AYOUNI books (submodule: its own repository and history) |
 | `books/ring-book/` | the archive of the author's first book (Apress, 2020); its manuscript files are never public |
 | `writing-framework/` | the AYOUNI Writing Framework: the one voice of the books (submodule: its own repository and history) |
 | `site-src/`, `tools/`, `.github/` | how the site is assembled and checked |

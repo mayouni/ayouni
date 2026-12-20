@@ -17,6 +17,7 @@ Two kinds of session work in this folder:
 | 2 | *Refinement-Oriented Programming* | `books/refinement-book/` | the **second** of the AYOUNI books (HOUSE-13); shipped as the Teaching Edition (web reader + PDF, on the house address, HOUSE-10 and HOUSE-11); its own repository (`mayouni/refinement-book`), a submodule of the house (HOUSE-19); **being rewritten radically in its own session**, Softanza as its technical foundation and Refine a product and IDE |
 | 3 | *Interfaces Under Law: UI governance for people and AI agents, using the Zayn language* | `books/zayn-book/` | the **third** of the AYOUNI books (HOUSE-26); its own repository (`mayouni/zayn-book`, the folder, the repository and the address keep the name `zayn`), a submodule of the house; English only; all pages `status: draft` |
 | 4 | *Aicha: Programmatic Intelligence and Domain Language Models for governed, sovereign AI agents* | `books/aicha-book/` | the **fourth** of the AYOUNI books (HOUSE-27); its own repository (`mayouni/aicha-book`), a submodule of the house; English only; all pages `status: draft`, drafted by the Aicha desk at the author's request |
+| 5 | *Testoor: Testing for Refinement-Oriented Programming, Softanza's paradigm for the agentic era: every program a graph, every test a tour* | `books/testoor-book/` | the **fifth** of the AYOUNI books (HOUSE-49); its own repository (`mayouni/testoor-book`), a submodule of the house; English only; a PDF to print with its covers, attached to the repository's release; all pages `status: draft`, drafted by the Testoor desk at the author's request |
 
 Unless the author says otherwise, a book session works in its book's folder; the house session works here at the root.
 
@@ -27,7 +28,7 @@ It is its own repository, a submodule of the house like the Softanza book. The p
 ## Publication (the house session's work)
 
 - Address: `https://mayouni.github.io/ayouni/`, repository `mayouni/ayouni`, public. A book is at `/books/<slug>/en/` and `/books/<slug>/fr/`,
-  with its covers, `book.json`, `llms-*.txt` and `agents/` under `/books/<slug>/`. Today's slugs: `refinement` (English only), `softanza`, `zayn` (English only), `aicha` (English only).
+  with its covers, `book.json`, `llms-*.txt` and `agents/` under `/books/<slug>/`. Today's slugs: `refinement` (English only), `softanza`, `zayn` (English only), `aicha` (English only), `testoor` (English only).
 - A book is a git **submodule**: it keeps its own repository and history; the house pins one commit. A book goes online, or changes online,
   only when a commit of the house moves its pointer.
 - `python tools/build_site.py` assembles `site/` (ignored by git) from the pinned books; `python tools/check_public.py site` is the gate

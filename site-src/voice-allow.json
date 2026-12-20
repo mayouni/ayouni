@@ -15,6 +15,21 @@
       "scope": "zayn",
       "match": "The \"Bounce\" Limit",
       "reason": "The title of one of Zayn's own interface rules, quoted verbatim in a law card: it is the rule's name, not a line about what the book lacks."
+    },
+    {
+      "scope": "testoor",
+      "match": "has not yet judged",
+      "reason": "The name of the fifth of Testoor's five verdicts on a claim, 'a person has not yet judged it' (the book's chapter 13): a state of a claim in a test's record, not a line about the book."
+    },
+    {
+      "scope": "testoor",
+      "match": "\\bnot run\\b",
+      "reason": "A test or a function that did not run is what Testoor's record names about the program under test (BROKE, UNREADABLE, a path that no tour takes); the testing book's subject, not a line about what the book lacks."
+    },
+    {
+      "scope": "testoor",
+      "match": "\\bis not tested\\b",
+      "reason": "The question that a person who decides asks of a program (the book's chapter 52), and the book's statements of how a version or a language is not tested; the subject of a testing book."
     }
   ]
 }

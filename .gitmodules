@@ -13,3 +13,6 @@
 [submodule "books/aicha-book"]
 	path = books/aicha-book
 	url = https://github.com/mayouni/aicha-book.git
+[submodule "books/testoor-book"]
+	path = books/testoor-book
+	url = https://github.com/mayouni/testoor-book.git
