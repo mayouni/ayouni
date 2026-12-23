@@ -155,11 +155,11 @@
           "kind": "pdf",
           "lang": "en",
           "to": "book.pdf",
-          "authority": "HOUSE-51",
+          "authority": "HOUSE-52",
           "local": "print/testoor-en.pdf",
-          "url": "https://github.com/mayouni/testoor-book/releases/download/proof-copy-2026-12-20-diagrams/testoor-en.pdf",
-          "sha256": "62ffde6029df2afbde6bab95d850f370383ce5a596086abe4814d8cb21abeb84",
-          "bytes": 13253513
+          "url": "https://github.com/mayouni/testoor-book/releases/download/proof-copy-2026-12-23/testoor-en.pdf",
+          "sha256": "975764a1626968875cb016086ba63ed3032f26a1a3ce461796949d5494a648d9",
+          "bytes": 13055475
         }
       ],
       "title": {
